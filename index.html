@@ -1,0 +1,1439 @@
+
+
+
+<!DOCTYPE html>
+<html>
+    
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="index, follow">
+    <meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>FableFoodswr —  FableFoodswr  Nutrient Analysis Application Services</title>
+    <meta property="og:title" content="FableFoodswr —  FableFoodswr  Nutrient Analysis Application Services" />
+    <meta property="og:image" content="posts/06-24-2026/Healthy_food_bf5bc_1.png" />
+    
+    <meta property="og:description" content="Understanding Nutrient Analysis Applications FableFoodswr provides services related to the development, implementation, and support of nutrient analysis." />
+    <meta name="description" content="Understanding Nutrient Analysis Applications FableFoodswr provides services related to the development, implementation, and support of nutrient analysis." />
+    <link rel="stylesheet" href="sources/style/slick.css" />
+    <link rel="stylesheet" href="sources/style/slick-theme.css" />
+    <link rel="stylesheet" href="sources/style/bootstrap.css" />
+    <link rel="stylesheet" href="sources/style/icons.css" />
+    
+     
+    <link rel="shortcut icon" href="brand.svg" type="image/x-icon" />
+    <link href="https://fonts.googleapis.com/css2?family=Teachers:ital,wght@0,400..800;1,400..800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&display=swap" rel="stylesheet" />
+
+    <script src="sources/js/bootstrap.js" crossorigin="anonymous"></script>
+    <script src="sources/js/jquery.min.js"></script>
+    <style>
+       body{
+           direction: ltr;
+           font-family: 'Teachers', sans-serif;
+           font-size: 13px;
+           margin: 0;
+           padding: 0;
+       }
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+input {
+    height: 45;
+}
+img, video{
+    max-width: 100%;
+}
+ul, nav{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+a {
+    text-decoration: none;
+    cursor: pointer;
+ }
+    .content-block {
+        word-break: break-all;
+        padding: 98px 0;
+    }
+
+    .content-block li {
+      list-style: disc;
+      margin: 0 20px;
+      padding:  6px 0;
+    }
+    .content-block p {
+      padding:  6px 0;
+    }
+.paddingCss {
+    padding-top: 71px;
+    padding-bottom: 71px;
+}
+h2 {
+    font-weight: 700;
+    text-align: center;
+    padding-top: 26px;
+    padding-bottom: 26px;
+}
+h3 {
+    padding: 19px;
+    font-weight: 700;
+}
+.header{
+   position: fixed;
+    height: 75px;
+    z-index: 200;
+    width: 100%;
+}
+.paddingCss{
+  padding-top: 75px;
+}
+.header .box {
+    display: flex;
+}
+.nav {
+   position: relative;
+    overflow: hidden;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: rgb(248,248,248);
+    padding: 6px;
+}
+.box {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+.box p {
+    font-size: 19px;
+    padding: 6px;
+}
+.logo img {
+    height: 45px;
+}
+.navig {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+.navig a {
+    padding: 6px;
+    color: black;
+}
+.navig a:hover {
+    color: #ffffff;
+}
+.main {
+    position: relative;
+    width: 100%;
+    height: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    overflow: hidden;
+}
+#section-1 .container {
+    padding: 150px 20px;
+}
+.row {
+    align-items: center;
+}
+.main-title {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    z-index: 1;
+    color: #fff;
+    font-size: 27px;
+    text-align: center;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.main-text {
+    text-align: center;
+    color: #fff;
+    font-size: 23px;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.main-content {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 99;
+    position: relative;
+    flex-direction: column;
+}
+.main-forma {
+    display: flex;
+    padding-top: 15px;
+    padding-bottom: 15px;
+}
+.main-content a {
+    margin-top: 15px;
+    margin-bottom: 15px;
+}
+.main-video {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    top: 0;
+    height: 700px;
+}
+.main-video video {
+    display: block;
+    height: 100%;
+    width: 100%;
+    object-fit: cover;
+}
+.galeri-main {
+    background: #ffffff;
+}
+.galeri-back {
+    background-image: url(pics/light-overlay-1600x9000.png);
+    background-position: center;
+    background-size: cover;
+}
+.galeri {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 71px;
+}
+.galeri div {
+    font-size: 19px;
+    padding: 6px;
+}
+
+.galeri-pictyre {
+    width: 50%;
+}
+.galeri h2{
+    text-align: start;
+}
+.carousel-inner img {
+    object-fit: cover;
+    background-position: center;
+    height: 500px;
+}
+.carousel-indicators button {
+    color: #fff;
+    z-index: 99;
+}
+.osnova-main {
+    display: flex;
+}
+.osnova-main img {
+    padding: 15px;
+}
+.osnova-text {
+    font-size: 17px;
+    padding: 15px;
+}
+.price--box {
+    margin-top: 17px;
+    font-size: 26px;
+    font-weight: 500;
+    color: black;
+}
+.reviews {
+    background-image: url(pics/hero-bg-1920x10800.jpg);
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    height: auto;
+}
+.reviews h2 {
+    color: #fff;
+
+}
+ .slider__items {
+      counter-reset: slide;
+      direction: ltr;
+    }
+
+    .slider__item {
+      overflow: hidden;
+      position: relative;
+      counter-increment: slide;
+      height: auto;
+      margin: 10px;
+    }
+
+    .slider img {
+      display: inline-block;
+      height: auto;
+      max-width: 100%;
+      border-radius: 50%;
+
+    }
+    .slider__item {
+
+        background-color: #fff;
+        padding: 16px;
+        border-radius: 5px;
+    }
+    .slider__item_inner {
+        overflow: hidden;
+        color: #fff;
+        text-align: center;
+        display: flex;
+        flex-direction: row;
+        gap: 16px;
+        align-items: center;
+
+    }
+
+    .slider__item_img {
+      flex: 0 0 100px;
+      max-width: 100px;
+    }
+
+    .slider__item_testimonial {
+      flex: 1 0 0;
+      display: flex;
+      flex-direction: column;
+      text-align: center;
+
+    }
+
+   .slider__item_name {
+        font-size: 18px;
+        margin-bottom: 8px;
+        color:  #000000;
+        text-align: start;
+        padding-top: 10px;
+        font-weight: bold;
+    }
+
+    .slider__item_text {
+      font-size: 17px;
+      color: rgba(113, 113, 113);
+      text-align: start;
+      gap: 10px;
+    }
+
+.slick-dots li button:before {
+    font-family: none;
+    font-size: 50px;
+    line-height: 20px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 20px;
+    height: 20px;
+    content: '-';
+    text-align: center;
+    opacity: .25;
+    color:  white;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+.slick-dots li.slick-active button:before {
+    opacity: .75;
+    color: white;
+}
+
+.quizblock--img__iconab{
+                        max-width: 800px;
+                        margin: 0 auto;
+                        width: 100%;
+                        color: inherit;
+                      }
+                      .quizblock--img__iconab__title{
+                        display: flex;
+                        align-items: center;
+                        gap: 21px;
+                        flex-direction: row;
+                        margin-bottom: 48px;
+                      }
+                      .quizblock--img__iconab__title i{
+                        font-size: 32px;
+                      }
+                      .quizblock--img__iconab__title h2{
+
+                      }
+                      .quizblock--img__iconab__content{
+                        display: flex;
+                        flex-direction: column-reverse;
+                        gap: 21px;
+                      }
+                      .qcontent--img__iconab__other{
+                        opacity: 0.9;
+                        font-weight: 700;
+                        font-size: 17px;
+                      }
+                      .noactv{
+                        display: none;
+                      }
+                      .qpic{
+                        display: flex;
+                        gap: 21px;
+                        flex-direction: column-reverse;
+                        margin-bottom: 21px;
+                      }
+                      .qpic img{
+                        width: 100%;
+                        height: 247px;
+                        object-fit: cover;
+                        position: relative;
+                        object-position: center;
+                      }
+                      .qpic h4{
+                        text-transform: inherit;
+                      }
+                      .answ{
+                        border: 2px solid #E07250;
+                        padding: 15px;
+                        border-radius: 6px;
+                        display: flex;
+                        align-items: center;
+                        gap: 10px;
+                        cursor: pointer;
+                      }
+                      .answ--img__iconab{
+                        display: flex;
+                        gap: 15px;
+                        flex-direction: column;
+                      }
+                      .answ > div{
+                        width: 26px;
+                        height: 26px;
+                        border: 2px solid #E07250;
+                        border-radius: 50%;
+                        position: relative;
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                      }
+                      .answ > div span{
+                        display: block;
+                        width: 12px;
+                        height: 12px;
+                        background: #E07250;
+                        border-radius: 50%;
+                        opacity: 0;
+                      }
+                      .actv{
+                        display: block;
+                      }
+                      .thanks--box{
+                        display: none;
+                        font-weight: 700;
+                        font-size: 23px;
+                        text-transform: inherit;
+                      }
+
+.survey {
+    background: #ffffff;
+}
+.survey-info {
+    background: url(pics/light-overlay-1600x9001.png);
+    background-position: center;
+    background-size: cover;
+}
+.footer {
+    display: flex;
+    flex-direction: column;
+}
+.footer-text {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+}
+.footer-main {
+    display: flex;
+    justify-content: center;
+    gap:32px;
+}
+.footer-forma {
+    width: 50%;
+}
+.footer-contact {
+    box-shadow: 0px 4px 6px 4px rgb(75 81 91 / 10%);
+    padding: 16px;
+}
+.input-container {
+      position: relative;
+      display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+      .podval-form-main{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.input-group-block__control{
+    display: block;
+    width: 100%;
+    padding: 0.375rem 0.75rem;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.5;
+    color: #212529;
+    background-color: #fff;
+    background-clip: padding-box;
+    border: 1px solid #ced4da;
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    border-radius: 0.25rem;
+    transition: border-color .15s ease-in-out,box-shadow .15s ease-in-out;
+}
+.textarea-group-block__control{
+    width: 100%;
+    border: 1px solid #ced4da;
+    border-radius: 0.25rem;
+    padding: 0.375rem 0.75rem;
+}
+.contacts {
+    display: flex;
+    padding-bottom: 26px;
+}
+.footer-text p {
+    padding-bottom: 26px;
+}
+.contacts i {
+    font-size: 32px;
+    padding: 26px;
+}
+.col-12 button {
+    width: 100%;
+}
+.adress {
+    padding-left: 15px;
+    padding-right: 15px;
+}
+
+.adress a{
+    text-decoration: none;
+    color: #000;
+}
+
+.podval {
+    display: flex;
+    background: #ffffff;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    padding: 15px 0px;
+}
+.podval a {
+    color: white;
+}
+.osnova-main img {
+    margin: 0 auto;
+    display: flex;
+}
+
+       #cookie-item-labelby{
+           display: none;
+           justify-content: space-between;
+           align-items: center;
+           position: fixed;
+           bottom: 16px;
+           left: 50%;
+           width: 1030px;
+           max-width: 90%;
+           transform: translateX(-50%);
+           padding: 16px;
+           background-color:  #2D132C;
+           border-radius: 15px;
+           box-shadow: 2px 3px 10px rgba(0, 0, 0, 0.8);
+           gap: 16px;
+           z-index: 999999;
+       }
+       #cookie-item-labelby button{
+           max-width: 200px;
+           width: 100%;
+       }
+
+       #cookie-item-labelby p{
+           margin: 0;
+           font-size: 13px;
+           color: #fff;
+       }
+
+
+       @media (min-width: 576px){
+           #cookie-item-labelby.show{
+               display: flex;
+           }
+       }
+
+       @media (max-width: 575px){
+           #cookie-item-labelby.show{
+               display: flex;
+               flex-direction: column;
+           }
+           button{
+               width: 100%;
+           }
+       }
+
+
+       @media (max-width: 991px) {
+
+        .navig {
+            flex-wrap: wrap;
+            gap: 10px;
+            justify-content: center;
+        }
+        #section-1 .container {
+            padding: 130px 20px;
+        }
+        .osnova-main {
+        flex-direction: column !important;
+        }
+    }
+
+@media(max-width: 767px) {
+     .header {
+        height: 150px;
+    }
+
+    .osnova-main {
+        flex-direction: column!important;
+    }
+    .galeri {
+        flex-direction: column!important;
+    }
+    .footer-main {
+        flex-direction: column!important;
+    }
+    .galeri-pictyre {
+       width: 100%;
+    }
+    .footer-forma {
+        width: 100%!important;
+    }
+    .carousel-inner img {
+        height: 300px;
+    }
+    #section-1 .container {
+        padding: 100px 20px;
+    }
+    .footer-text p {
+        padding: 14px
+    }
+    .main-title {
+        padding-top: 80px;
+        font-size: 22px;
+    }
+     .main-text {
+        font-size: 20px;
+    }
+}
+@media(max-width: 520px) {
+    .header {
+        height: 150px;
+    }
+    .podval {
+        flex-direction: column!important;
+    }
+    .main-title {
+        padding-top: 80px;
+        font-size: 18px;
+    }
+     .main-text {
+        font-size: 16px;
+    }
+    .main-rov {
+         flex-direction: column!important;
+
+    }
+    .col {
+        padding: 15px;
+    }
+}
+        .but,
+        button {
+        outline: none;
+        border: none;
+        background: inherit;
+        padding: 10px;
+        box-sizing: border-box !important;
+        }
+
+        .button-1 {
+        padding: 1em 1.6em;
+        border: 0;
+        transition: all .5s ease-in-out;
+        font-size: 17px;
+        letter-spacing: 0.1rem;
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        color: rgb(0, 0, 0);
+        font-weight: bolder;
+        backdrop-filter: blur(5px);
+        background-color: rgba(255, 255, 255, 1);
+        border-radius: 26px;
+        box-shadow: 0px 0px 0px 0px rgba(145, 192, 255, 0.5),
+            inset -8px -8px 16px 0px rgba(145, 193, 255, 0.973),
+            inset 0px 11px 28px 0px rgb(255, 255, 255);
+        }
+
+        .button-1:hover {
+        transition: all .5s ease-in-out;
+        backdrop-filter: blur(5px);
+        background-color: rgba(255, 255, 255, 1);
+        border-radius: 26px;
+        box-shadow: 0px 0px 0px 0px rgba(145, 192, 255, 0.5),
+            inset 8px -8px 16px 10px rgb(145, 193, 255),
+            inset 0px 11px 28px 0px rgb(255, 255, 255);
+        }
+
+        .button-1:active {
+        border-radius: 26px;
+        box-shadow: 0px 0px 0px 0px rgba(145, 193, 255, 0.822),
+            inset -8px -8px 16px 10px #91c0ff99,
+            inset 0px 11px 28px 50px rgb(255, 255, 255);
+        }
+
+        .button-2{
+        padding: 0.9em 1.6em;
+        border: none;
+        outline: none;
+        color: #FFF;
+        font-family: inherit;
+        font-weight: 500;
+        font-size: 17px;
+        cursor: pointer;
+        position: relative;
+        z-index: 0;
+        border-radius: 12px;
+        }
+
+        .button-2::after {
+        content: "";
+        z-index: -1;
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        background-color: rgb(46, 46, 46);
+        left: 0;
+        top: 0;
+        border-radius: 10px;
+        }
+
+
+        .button-2::before {
+        content: "";
+        background: linear-gradient(45deg,
+            #FF0000, #002BFF, #FF00C8, #002BFF,
+            #FF0000, #002BFF, #FF00C8, #002BFF);
+        position: absolute;
+        top: -2px;
+        left: -2px;
+        background-size: 600%;
+        z-index: -1;
+        width: calc(100% + 4px);
+        height: calc(100% + 4px);
+        filter: blur(8px);
+        animation: glowing 20s linear infinite;
+        transition: opacity .3s ease-in-out;
+        border-radius: 10px;
+        opacity: 0;
+        }
+
+
+        .button-2:hover::before {
+        opacity: 1;
+        }
+
+        .button-2:active:after {
+        background: transparent;
+        }
+
+        .button-2:active {
+        color: #FFF;
+        font-weight: bold;
+        }
+
+        .button-3 {
+        padding: 0.9em 1.9em;
+        font-size: 16px;
+        border: none;
+        background: #6285f8;
+        color: white;
+        cursor: pointer;
+        position: relative;
+        z-index: 1;
+        }
+
+        .button-3:hover {
+        color: rgb(255, 255, 255);
+        }
+
+        .button-3::before,
+        .button-3::after {
+        content: "";
+        position: absolute;
+        top: 0%;
+        left: 0%;
+        width: 100%;
+        height: 100%;
+        background: rgba(128, 128, 128, 0.096);
+        backdrop-filter: blur(10px);
+        z-index: -1;
+        transition: all 0.4s;
+        }
+
+        .button-3::after {
+        z-index: -2;
+        transition: all 0.4s;
+        }
+
+        .button-3:hover::before {
+        background: rgb(0, 0, 0, 0.315);
+        border-radius: 10px;
+        }
+
+        .button-3:hover::after {
+        background: linear-gradient(to right, #cb6ce6, #38b6ff);
+        border-radius: 10px;
+        transform: scale(1.07, 1.2) rotateX(180deg);
+        }
+
+        .button-4 {
+        text-decoration: none;
+        padding: 14px 24px;
+        color: #8c8888;;
+        border: 1px solid #1f1d1d;
+        overflow: hidden;
+        position: relative;
+        transition: color .5s .25s;
+        border-radius: 2px;
+        background: transparent;
+        }
+
+        .button-4::before,
+        .button-4::after {
+        content: '';
+        position: absolute;
+        top: 0;
+        width: 50%;
+        height: 100%;
+        background-color: #181818;
+        z-index: -1;
+        transform: scaleX(0);
+        transition: transform .5s cubic-bezier(.785, .135, .15, .86);
+        }
+
+        .button-4::before {
+        left: 0;
+        transform-origin: left;
+        }
+
+        .button-4::after {
+        right: 0;
+        transform-origin: right;
+        }
+
+        .button-4:hover::before,
+        .button-4:hover::after {
+        transform: scaleX(1);
+        }
+
+        .button-4:hover {
+        color: #f8f8f8;
+        transition-delay: .5s;
+        }
+
+        .button-5 {
+        background-color: rgb(82, 163, 255);
+        color: #f8f8f8;
+        border: 0 none;
+        padding: 15px 30px;
+        text-decoration: none;
+        display: inline-block;
+        transition: background-color 300ms ease, color 300ms ease;
+        font-size: 17px;
+        position: relative;
+        text-align: center;
+        cursor: pointer;
+        }
+
+        .button-5::before,
+        .button-5::after {
+        content: attr(data-label);
+        display: inline-block;
+        position: absolute;
+        transition: all 300ms ease;
+        width: 100%;
+        left: 0;
+        top: 50%;
+        color: white;
+        }
+
+        .button-5::before {
+        opacity: 0;
+        transform: translateY(calc(-50% - 15px));
+        }
+
+        .button-5::after {
+        opacity: 1;
+        transform: translateY(-50%);
+        }
+
+        .button-5:hover {
+        background-color: rgb(66, 133, 209);
+        }
+
+        .button-5:hover::before {
+        opacity: 1;
+        transform: translateY(-50%);
+        }
+
+        .button-5:hover::after {
+        opacity: 0;
+        transform: translateY(calc(-50% + 15px));
+        }
+
+        button:active {
+        background-color: rgb(82, 163, 255);
+        }
+    </style>
+    
+  </head>
+
+  <body>
+
+    
+
+    <header class="header">
+            <div class="conteiner">
+                <div class="nav flex-row">
+                    <div class="box" >
+                        <div class="logo">
+                            <img src="brand.svg" alt="logo">
+                        </div>
+                        <div>
+                            <p>FableFoodswr</p>
+                        </div>
+                    </div>
+
+                    <div>
+                        <ul class="navig">
+                            <li><a href="./">Home</a></li>
+                            <li><a href="./#section-2">About us</a></li>
+                            <li><a href="./#section-3">Reviews</a></li>
+                            <li><a href="./#section-4">Quiz</a></li>
+                            
+                        </ul>
+                    </div>
+                </div>
+            </div>
+    </header>
+    
+    <section id="section-1">
+        <div class="main brand__galleryop">
+            <div class="container">
+                <div class="main-content">
+                    <div class="main-title">
+                        Welcome to FableFoodswr, your trusted partner in healthy nutrition. Discover balanced food choices, reliable nutritional insights, and innovative products designed to support your well-organized diet. Embrace a modern approach to eating well with transparency, consistency, and informed dietary planning tailored to your everyday needs.
+                    </div>
+                    <div class="main-text">
+                        At FableFoodswr, we are dedicated to promoting healthy nutrition through a holistic approach that combines balanced food choices, accurate nutrient analysis, and thoughtfully developed products. Our mission is to empower you with reliable nutritional information and innovative food and beverage solutions that support your dietary goals. We believe in transparency and consistency, ensuring every product and recommendation is based on careful ingredient selection and scientific understanding. Whether you're looking to improve your daily diet or explore new ways to nourish your body, FableFoodswr is here to guide you on your journey toward better health and wellbeing.
+                    </div>
+                    
+                </div>
+            </div>
+            <div class="main-video">
+                <video class="video" src="pics/hero-q800.mp4" autoplay muted loop></video>
+            </div>
+        </div>
+    </section>
+    
+    <section id="section-2" class="paddingCss container">
+        <div class="container osnova catalogqr-icon">
+            <h2> FableFoodswr  Nutrient Analysis Application Services</h2>
+            <div class="osnova-main flex-row-reverse">
+                <div style="flex-shrink: 0">
+                    <img class="main-img imgSize" src="posts/06-24-2026/Healthy_food_bf5bc_1.png" alt=" FableFoodswr  Nutrient Analysis Application Services">
+                </div>
+                <div class="osnova-text">
+                    <h1>Understanding Nutrient Analysis Applications<span></span></h1>
+<p> FableFoodswr  provides services related to the development, implementation, and support of nutrient analysis applications designed to help organizations manage, organize, and evaluate nutritional information in a structured digital environment. These applications are intended for use in situations where food composition, ingredient data, nutritional values, and dietary information need to be processed accurately and presented in an accessible format.</p>
+<p>Nutrient analysis software combines databases, calculation tools, reporting features, and user-friendly interfaces into a single digital platform. Depending on the intended use, the application may support food manufacturers, catering services, educational institutions, research organizations, healthcare environments, or businesses involved in food information management.</p>
+<p>The overall purpose of nutrient analysis applications is to organize nutritional data, simplify information processing, and improve consistency in nutritional calculations.</p>
+<h1>Role of Digital Nutrition Management</h1>
+<p>Modern food information systems often contain thousands of ingredients, recipes, nutritional values, and serving sizes. Managing this information manually can become increasingly complex as databases expand.</p>
+<p>Digital nutrient analysis applications centralize information within structured databases. This allows nutritional data to be stored, updated, searched, and analyzed using standardized procedures.</p>
+<p>Centralized information management also supports consistency when nutritional values are referenced across multiple products, recipes, or documentation systems.</p>
+<h1>Nutritional Database Organization</h1>
+<p>A core component of nutrient analysis applications is the nutritional database. This database contains detailed information about ingredients and their nutritional composition.</p>
+<p>Data may include energy values, proteins, carbohydrates, fats, vitamins, minerals, fiber, sodium, sugars, and other nutritional components depending on the available information sources.</p>
+<p>Applications organize this information using structured categories, making it easier to search, compare, and reference nutritional values across different food items.</p>
+<h1>Ingredient Management Features</h1>
+<p>Ingredient management allows users to organize food components within a structured system. Each ingredient may contain detailed nutritional information, measurement units, supplier references, and descriptive data.</p>
+<p>Applications may support ingredient categorization, database updates, version management, and standardized naming conventions to improve consistency throughout the system.</p>
+<p>Organized ingredient libraries simplify recipe creation and nutritional calculations while reducing duplicate records.</p>
+<h1>Recipe Analysis Capabilities</h1>
+<p>One of the primary functions of nutrient analysis software is recipe evaluation. Applications calculate nutritional values by combining ingredient data with specified quantities.</p>
+<p>The software processes nutritional information automatically and generates summaries based on serving sizes, preparation methods, or recipe adjustments.</p>
+<p>Recipe analysis allows users to examine the nutritional composition of individual dishes while maintaining consistent calculation procedures across multiple recipes.</p>
+<h1>Serving Size Calculations</h1>
+<p>Serving sizes play an important role in nutritional reporting. Applications may include tools for defining portion sizes, adjusting recipe quantities, and recalculating nutritional values automatically.</p>
+<p>This functionality allows nutritional information to remain consistent when recipes are modified or prepared in different quantities.</p>
+<p>Automated calculations reduce manual processing while maintaining standardized reporting formats.</p>
+<h1>Nutritional Reporting</h1>
+<p>Reporting tools transform nutritional data into organized summaries suitable for documentation and internal review.</p>
+<p>Reports may present nutritional values in tables, charts, ingredient summaries, or structured information sheets. Different reporting formats can be adapted for operational requirements or documentation standards.</p>
+<p>Consistent reporting improves readability and simplifies nutritional information management.</p>
+<h1>Food Label Information Support</h1>
+<p>Many nutrient analysis applications include tools that organize nutritional information intended for food labeling processes.</p>
+<p>Applications may generate structured nutritional panels using calculated values from recipes and ingredient databases. These reports can assist with internal documentation and product information management.</p>
+<p>The software focuses on organizing data rather than replacing applicable regulatory review processes.</p>
+<h1>Data Accuracy and Validation</h1>
+<p>Reliable nutritional analysis depends on accurate information. Applications often include validation features that identify incomplete entries, inconsistent measurements, or missing nutritional values.</p>
+<p>Validation procedures help maintain data quality throughout the database and reduce calculation inconsistencies.</p>
+<p>Accurate information contributes to reliable reporting and consistent nutritional documentation.</p>
+<h1>Multi-User Access Management</h1>
+<p>Organizations frequently require multiple users to access nutritional databases. Applications may include role-based access controls that define editing permissions, viewing rights, and administrative responsibilities.</p>
+<p>These systems help maintain database integrity while supporting collaboration between departments.</p>
+<p>Access management also contributes to organized information governance.</p>
+<h1>Integration with Existing Systems</h1>
+<p>Nutrient analysis applications can often be integrated with inventory systems, recipe management software, production databases, or enterprise management platforms.</p>
+<p>Integration reduces duplicate data entry and supports consistent information across multiple operational systems.</p>
+<p>Coordinated information exchange helps improve workflow efficiency while maintaining centralized nutritional records.</p>
+<h1>Data Security and Information Protection</h1>
+<p>Applications handling nutritional databases often include security features designed to protect stored information.</p>
+<p>Access controls, authentication systems, encrypted communications, and backup procedures contribute to data protection and operational reliability.</p>
+<p>Security measures help ensure that nutritional records remain available while limiting unauthorized modifications.</p>
+<h1>User Interface Design</h1>
+<p>A clear and organized interface supports efficient navigation throughout the application.</p>
+<p>Menus, search tools, ingredient lists, reporting sections, and calculation modules are arranged to simplify access to nutritional information.</p>
+<p>Interface design emphasizes readability and structured information presentation rather than unnecessary complexity.</p>
+<h1>Maintenance and Database Updates</h1>
+<p>Nutritional databases require ongoing maintenance as ingredient information, food products, and nutritional references evolve over time.</p>
+<p>Applications may support database updates, version control, record revisions, and information synchronization.</p>
+<p>Regular maintenance helps ensure that nutritional calculations continue using current available information.</p>
+<h1>Scalability for Different Organizations</h1>
+<p>Nutrient analysis applications can be adapted for organizations of different sizes. Smaller businesses may require compact databases with straightforward reporting tools, while larger organizations may utilize extensive ingredient libraries and advanced management functions.</p>
+<p>Scalable system architecture allows applications to accommodate growing information requirements without fundamentally changing operational workflows.</p>
+<p>Flexible configuration supports diverse organizational needs.</p>
+<h1>Documentation and Record Management</h1>
+<p>Applications frequently include document management capabilities that organize recipes, nutritional summaries, ingredient specifications, and historical records.</p>
+<p>Structured documentation improves information retrieval and supports long-term record organization.</p>
+<p>Archived information allows previous nutritional calculations to remain accessible for reference purposes.</p>
+<h1>Technical Support and Application Management</h1>
+<p> FableFoodswr  services also include assistance related to application configuration, deployment planning, software maintenance, and operational support.</p>
+<p>Technical management may involve installation guidance, software updates, database configuration, user administration, and compatibility assessments with existing digital environments.</p>
+<p>These services help maintain stable application performance throughout its operational lifecycle.</p>
+<h1>Future Development of Nutrient Analysis Software</h1>
+<p>Digital nutrition management continues to evolve alongside advances in cloud computing, data processing, mobile applications, and information systems.</p>
+<p>Future nutrient analysis platforms are expected to incorporate expanded database capabilities, enhanced visualization tools, improved interoperability, and more advanced reporting functions while maintaining structured nutritional information management.</p>
+<p>Technological development continues to influence how nutritional data is organized, processed, and presented across different sectors.</p>
+<h1>Conclusion</h1>
+<p> FableFoodswr  nutrient analysis application services focus on the development, implementation, integration, and support of digital platforms for organizing nutritional information. Through structured databases, ingredient management, recipe analysis, serving size calculations, reporting tools, data validation, security features, and system integration, these applications provide comprehensive environments for managing food composition and nutritional data across a variety of professional settings.</p>
+                     
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="section-3">
+        <div class="reviews paddingCss">
+            <div class="container">
+            <h2>Reviews</h2>
+            <div class="slider slider__items">
+                    <div class="slider__item">
+                    <div class="slider__item_inner">
+                        <span class="slider__item_img">
+                        <img class="slider__item_photo" src="pics/icon-DPr-0.jpg" alt="">
+                        </span>
+                        <span class="slider__item_testimonial">
+                        <span class="slider__item_name">Emily Brooks</span>
+                        <span class="slider__item_text">
+                            FableFoodswr offers the perfect balance of taste and health. Their nutritional insights have helped me stay on track effortlessly.
+                        </span>
+                        </span>
+                    </div>
+                    </div>
+                    <div class="slider__item">
+                    <div class="slider__item_inner">
+                        <span class="slider__item_img">
+                        <img src="pics/male-426x240-0.jpg" alt="">
+                        </span>
+                        <span class="slider__item_testimonial">
+                        <span class="slider__item_name">James Anderson</span>
+                        <span class="slider__item_text">
+                            FableFoodswr has completely transformed the way I approach my meals. The clear nutritional information helps me make better choices every day.
+                        </span>
+                        </span>
+                    </div>
+                    </div>
+                    <div class="slider__item">
+                    <div class="slider__item_inner">
+                        <span class="slider__item_img">
+                        <img src="pics/icon-DPr-1.jpg" alt="">
+                        </span>
+                        <span class="slider__item_testimonial">
+                        <span class="slider__item_name">Sophia Collins</span>
+                        <span class="slider__item_text">
+                            I love how FableFoodswr combines science and delicious ingredients. It’s made eating healthy feel natural and satisfying.
+                        </span>
+                        </span>
+                    </div>
+                    </div>
+                    <div class="slider__item">
+                    <div class="slider__item_inner">
+                        <span class="slider__item_img">
+                        <img src="pics/male-426x240-1.jpg" alt="">
+                        </span>
+                        <span class="slider__item_testimonial">
+                        <span class="slider__item_name">Michael Bennett</span>
+                        <span class="slider__item_text img__iconab">
+                            I appreciate the quality and transparency in every product from FableFoodswr. It’s made maintaining a balanced diet straightforward and enjoyable.
+                        </span>
+                        </span>
+                    </div>
+                    </div>
+            </div>
+            </div>
+        </div>
+    </section>
+    
+
+
+    <section id="section-4" class="survey">
+            <div class="survey-info paddingCss">
+                <div class="container">
+                    <h2>Quiz</h2>
+                    <div class='quizblock--img__iconab'>
+                      <div class='quizblock--img__iconab__title'>
+                        <i class="bi bi-receipt-cutoff"></i>
+                        <h2>We suggest that you make our services even better, take a survey, it will take very little time.</h2>
+                      </div>
+                      <div class='quizblock--img__iconab__content'>
+                        <div class='qcontent--img__iconab__other'>
+                          Question 1 of 4
+                        </div>
+                        <div class='thanks--box'>Poll passed. Thank you!</div>
+                        <div class='qcontent--img__iconab__answer'>
+                          <div class='qcontent--img__iconab__quest1 actv'>
+                            <div class='qpic'>
+                              <img src='pics/album-YIrCb0.jpg' alt=''>
+                              <h4>Have you heard of our company before?</h4>
+                            </div>
+                            <div class='answ--img__iconab'>
+                              <div class='answ1--img__iconab answ'>
+                                <div><span class='opac'></span></div>
+                                Yes
+                              </div>
+                              <div class='answ1--img__iconab answ'>
+                                <div><span class='opac'></span></div>
+                                Seeing your company for the first time
+                              </div>
+                              <div class='answ1--img__iconab answ'>
+                                <div><span class='opac'></span></div>
+                                I don't know
+                              </div>
+                            </div>
+                          </div>
+                          <div class='qcontent--img__iconab__quest2 noactv'>
+                            <div class='qpic'>
+                              <img src='pics/album-YIrCb1.jpg' alt=''>
+                              <h4>Have you already used the services of our company?</h4>
+                            </div>
+                            <div class='answ--img__iconab'>
+                              <div class='answ2--img__iconab answ'>
+                                <div><span class='opac'></span></div>
+                                More than once
+                              </div>
+                              <div class='answ2--img__iconab answ'>
+                                <div><span class='opac'></span></div>
+                                Never used your services
+                              </div>
+                              <div class='answ2--img__iconab answ'>
+                                <div><span class='opac'></span></div>
+                                I find it difficult to answer
+                              </div>
+                            </div>
+                          </div>
+                          <div class='qcontent--img__iconab__quest3 noactv'>
+                            <div class='qpic'>
+                              <img src='pics/album-YIrCb2.jpg' alt=''>
+                              <h4>How do you assess the quality of our company's services?</h4>
+                            </div>
+                            <div class='answ--img__iconab'>
+                              <div class='answ3--img__iconab answ'>
+                                <div><span class='opac'></span></div>
+                                Yes
+                              </div>
+                              <div class='answ3--img__iconab answ'>
+                                <div><span class='opac'></span></div>
+                                I'm not happy
+                              </div>
+                              <div class='answ3--img__iconab answ'>
+                                <div><span class='opac'></span></div>
+                                More likely yes than no
+                              </div>
+                            </div>
+                          </div>
+                          <div class='qcontent--img__iconab__quest4 noactv'>
+                            <div class='qpic'>
+                              <img src='pics/album-YIrCb3.jpg' alt=''>
+                              <h4>Will you invite friends to our company?</h4>
+                            </div>
+                            <div class='answ--img__iconab'>
+                              <div class='answ4--img__iconab answ'>
+                                <div><span class='opac'></span></div>
+                                Yes
+                              </div>
+                              <div class='answ4--img__iconab answ'>
+                                <div><span class='opac'></span></div>
+                                Sorry, but no
+                              </div>
+                              <div class='answ4--img__iconab answ'>
+                                <div><span class='opac'></span></div>
+                                I don't know
+                              </div>
+                            </div>
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <script>
+  if(localStorage.getItem('quiz') == 'go'){
+    $('.qcontent--img__iconab__answer').hide();
+    $('.qcontent--img__iconab__other').hide();
+    $('.thanks--box').show();
+  }
+  $('.answ').hover(function () {
+      $( this ).find('.opac').animate({
+        opacity: '1'
+    },200);
+  },
+  function () {
+    $( this ).find('.opac').animate({
+        opacity: '0'
+    },200);
+  });
+  $('.answ1--img__iconab').click(function () {
+        $('.qcontent--img__iconab__quest1').fadeOut('slow', function () {
+          $('.qcontent--img__iconab__quest2').fadeIn('slow');
+        });
+        setTimeout(function () {
+          $('.qcontent--img__iconab__other').text('Question 2 from 4');
+        }, 400);
+
+   }),
+  $('.answ2--img__iconab').click(function () {
+      $('.qcontent--img__iconab__quest2').fadeOut('slow', function () {
+          $('.qcontent--img__iconab__quest3').fadeIn('slow');
+      });
+      setTimeout(function () {
+        $('.qcontent--img__iconab__other').text('Question 3 from 4');
+      }, 400);
+  }),
+  $('.answ3--img__iconab').click(function () {
+      $('.qcontent--img__iconab__quest3').fadeOut('slow', function () {
+          $('.qcontent--img__iconab__quest4').fadeIn('slow');
+      });
+      setTimeout(function () {
+        $('.qcontent--img__iconab__other').text('Question 4 from 4');
+      }, 400);
+  }),
+  $('.answ4--img__iconab').click(function () {
+    setTimeout(function () {
+        $('.qcontent--img__iconab__quest4').fadeOut(300);
+        $('.qcontent--img__iconab__other').fadeOut(300);
+    }, 500);
+    setTimeout(function () {
+        $('.thanks--box').fadeIn(300);
+        localStorage.setItem('quiz', 'go');
+    }, 900);
+
+});
+</script>
+                </div>
+            </div>
+    </section>
+    <footer id="section-5" class="paddingCss">
+        <div class="conteiner">
+            <div class="footer">
+             
+            <div class="footer-main flex-row container">
+                
+                
+            </div>
+        </div>
+        </div>
+    </footer>
+
+    
+    <section class="conteiner podval flex-row-reverse">
+        <div class="privacy">
+            <a href="privacyPolicy.html" target="_blank">Privacy policy</a>
+        </div>
+        <div class="privacy">
+            <a href="terms-of-service.html"  target="_blank">Terms & Conditions</a>
+        </div>
+        <div class="privacy">
+           <a href="disclaimer.html" target="_blank">Disclaimer</a>
+        </div>
+    </section>
+ 
+
+    <script type="text/javascript" src="sources/js/slick.js"></script>
+    <script type="text/javascript" src="sources/js/script.js"></script>
+
+    <script>
+        let sections = $('section'),
+        nav = $('nav'),
+        nav_height = nav.outerHeight();
+        $(window).on('scroll', function () {
+            $('nav a').removeClass('active');
+            let cur_pos = $(this).scrollTop();
+            sections.each(function() {
+                let top = $(this).offset().top - nav_height - 180,
+                bottom = top + $(this).outerHeight();
+                if (cur_pos >= top && cur_pos <= bottom) {
+                    nav.find('a').removeClass('active');
+                    sections.removeClass('active');
+                    $(this).addClass('active');
+                    nav.find('a[href="#'+$(this).attr('id')+'"]').addClass('active');
+                }
+            });
+        });
+        nav.find('a').on('click', function () {
+            let $el = $(this),
+            id = $el.attr('href');
+            $('html, body').animate({
+                scrollTop: $(id).offset().top - nav_height
+            }, 600);
+            return false;
+        });
+
+
+
+        $('.slider').slick({
+        dots: true,
+        infinite: false,
+        speed: 300,
+        slidesToShow: 2,
+        slidesToScroll: 1,
+        arrows: false,
+        responsive: [
+            {
+            breakpoint: 1024,
+            settings: {
+                slidesToShow: 1,
+                slidesToScroll: 1,
+                infinite: true,
+                arrows: false,
+                dots: true
+            }
+            },
+            {
+            breakpoint: 600,
+            settings: {
+                slidesToShow: 1,
+                slidesToScroll: 1,
+                arrows: false,
+            }
+            },
+            {
+            breakpoint: 480,
+            settings: {
+                slidesToShow: 1,
+                arrows: false,
+                slidesToScroll: 1
+            }
+            }
+        ]
+        });
+    </script>
+
+    <script>
+       const sliderItemInner = document.querySelector('.slider__item_inner');
+        const sliderItems = document.querySelectorAll('.slider__item');
+        const main = document.querySelector('.main');
+        const cont = document.querySelector('.cont');
+        const karta = document.querySelector('.karta');
+        const icon = document.querySelector('.icon');
+        const vidgyk = document.querySelector('.vidgyk');
+        const nameText = document.querySelectorAll('.name, .textvidgyk');
+        const linev = document.querySelector('.linev');
+        const vidgykImg = document.querySelector('.vidgyk img');
+        const headBoxRow = document.querySelector('.headBox .row');
+        const logtipBox = document.querySelector('.logtip--box');
+        const headBoxH3 = document.querySelector('.headBox h3');
+        const mainBlock = document.querySelector('.main-block');
+        const mainTitle = document.querySelector('.main-title');
+        const headBtn = document.querySelector('.head-btn');
+        const statistics = document.querySelector('.statistics');
+        const backHexaOpacity = document.querySelector('.back-hexa-opacity');
+        const bigFigureSvg = document.querySelector('.bigFigure svg');
+        const left = document.querySelector('.left');
+        const searchLink = document.querySelector('.search-link');
+        const searchInput = document.querySelector('.search');
+        const upBlock = document.querySelector('.up-block');
+        const downBlock = document.querySelector('.down-block');
+        const primaryContentBox = document.querySelector('.primary-content-box');
+        const contentWrapImg = document.querySelector('.content-wrap-img img');
+        const survey = document.querySelector('.survey');
+        const surveyInfo = document.querySelector('.survey-info');
+        const podval = document.querySelector('.podval');
+        const podvalLinks = document.querySelectorAll('.podval a, .privacy');
+        const galeriMain = document.querySelector('.galeri-main');
+        const galeri = document.querySelector('.galeri');
+        const slickDotsButtons = document.querySelectorAll('.slick-dots li button');
+        const sliderItemName = document.querySelector('.slider__item_name');
+        const sliderItemText = document.querySelector('.slider__item_text');
+        const osnovaMain = document.querySelector('.osnova-main');
+        const imgSize = document.querySelector('.imgSize');
+
+        function adjustTextColor(element, elementsToColor) {
+            if (!element) return;
+            const bgColor = window.getComputedStyle(element).backgroundColor;
+            const isLight = tinycolor(bgColor).isLight();
+            elementsToColor.forEach(el => {
+                if (el) el.style.color = isLight ? '#222' : '#fff';
+            });
+        }
+
+        adjustTextColor(survey, [survey, surveyInfo]);
+        adjustTextColor(podval, podvalLinks);
+        adjustTextColor(galeriMain, [galeriMain, galeri]);
+
+        slickDotsButtons.forEach(button => button.style.color = 'rgba(255, 255, 255)');
+
+        if (sliderItemInner && window.getComputedStyle(sliderItemInner).flexDirection === 'column') {
+            if (sliderItemName) sliderItemName.style.textAlign = 'center';
+            if (sliderItemText) sliderItemText.style.textAlign = 'center';
+        }
+
+        if (osnovaMain && (osnovaMain.classList.contains('flex-column-reverse') || osnovaMain.classList.contains('flex-column'))) {
+            if (imgSize) {
+                imgSize.style.display = 'flex';
+                imgSize.style.margin = '0 auto';
+            }
+        } else {
+            if (imgSize) imgSize.style.maxWidth = '500px';
+        }
+
+        </script> 
+
+    
+    
+   
+  </body>
+  
+</html>
+
